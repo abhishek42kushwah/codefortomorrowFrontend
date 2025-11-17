@@ -1,0 +1,749 @@
+.app-container { padding: 20px; font-family: sans-serif; }
+.card-list.list .card { border: 1px solid #ddd; margin: 10px 0; padding: 10px; display: flex; align-items: center; justify-content: space-between; }
+.card-list.grid { display: flex; flex-wrap: wrap; gap: 10px; }
+.card-list.grid .card { width: 30%; border: 1px solid #ddd; padding: 10px; position: relative; }
+.card img { width: 100%; height: 150px; object-fit: cover; }
+.remove-btn { background: red; color: white; border: none; cursor: pointer; position: absolute; top: 5px; right: 5px; }
+.pagination { margin-top: 20px; }
+.pagination button { margin: 0 5px; }
+.pagination .active { font-weight: bold; }
+.feedback-btn { margin: 10px 0; padding: 10px 20px; background: #a2f5bf; border: none; cursor: pointer; }
+.feedback-form { position: fixed; top: 20%; left: 50%; transform: translateX(-50%); background: #fff; border: 1px solid #ccc; padding: 20px; z-index: 10; }
+.feedback-form input, .feedback-form textarea { display: block; width: 100%; margin-bottom: 10px; padding: 5px; }
+/* App Container */
+.app-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app-container h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* Main section: left toggle + right cards */
+.main-section {
+  display: flex;
+  gap: 20px;
+}
+
+/* Left Panel (Toggle) */
+.left-panel {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+/* Right Panel (Feedback + Cards) */
+.right-panel {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Feedback Card */
+.feedback-card {
+  position: relative;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.feedback-card h3 {
+  margin: 0;
+  font-size: 20px;
+  color: #333;
+}
+
+.feedback-card p {
+  margin: 5px 0 0;
+  color: #666;
+  font-size: 14px;
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border: none;
+  background-color: #f0f0f0;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  line-height: 25px;
+}
+
+/* Random Image */
+.card-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* CardList */
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* View Toggle Card */
+.view-toggle-card {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 150px;
+  text-align: center;
+}
+
+.view-toggle-card h4 {
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Toggle Button */
+.toggle-btn {
+  background-color: #775de1;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.toggle-btn:hover {
+  background-color: #5c3cc7;
+}
+/* App Container */
+.app-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app-container h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* Main section: left + right */
+.main-section {
+  display: flex;
+  gap: 20px;
+}
+
+/* Left Panel */
+.left-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* User Card */
+.user-card {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  gap: 15px;
+}
+
+.user-photo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-name {
+  font-weight: 600;
+  font-size: 16px;
+  color: #333;
+}
+
+/* View Toggle Card */
+.view-toggle-card {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.view-toggle-card h4 {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #333;
+}
+
+.toggle-btn {
+  background-color: #775de1;
+  color: #fff;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.toggle-btn:hover {
+  background-color: #5c3cc7;
+}
+
+/* Feedback Card */
+.feedback-card {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.feedback-card h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.feedback-card p {
+  margin: 8px 0 12px;
+  font-size: 14px;
+  color: #666;
+}
+
+/* Right Panel */
+.right-panel {
+  flex: 3;
+}
+
+/* CardList */
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+.feedback-card {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  display: flex;
+  flex-direction: column; /* stack items vertically */
+  align-items: center;
+  gap: 15px; /* space between heading and button */
+}
+
+.feedback-card h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.feedback-card button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  background-color: #775de1;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.feedback-card button:hover {
+  background-color: #5c3cc7;
+}
+/* CARD LIST STYLING */
+
+/* Grid Layout */
+.card-list.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* List Layout */
+.card-list.list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* INDIVIDUAL CARD */
+.card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center for grid view */
+  text-align: center;
+  min-height: 280px; /* fixed height for uniformity */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* Circular Image */
+.card-img-circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 2px solid #775de1;
+}
+
+/* Card Title */
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 5px 0;
+  color: #333;
+}
+
+/* Card Body */
+.card-body {
+  font-size: 14px;
+  color: #666;
+  flex-grow: 1;
+}
+
+/* LIST VIEW SPECIFIC */
+.card-list.list .card {
+  flex-direction: row;
+  align-items: center;
+  text-align: left;
+  min-height: auto;
+  padding: 15px 20px;
+}
+
+.card-list.list .card-img-circle {
+  margin-bottom: 0;
+  margin-right: 15px;
+  width: 60px;
+  height: 60px;
+}
+
+/* PAGINATION STYLING */
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 8px;
+}
+
+.pagination button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.pagination button:hover {
+  background-color: #775de1;
+  color: #fff;
+}
+
+.pagination button.active {
+  background-color: #775de1;
+  color: #fff;
+  border-color: #775de1;
+}
+/* Grid Layout */
+.card-list.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* List Layout */
+.card-list.list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Card */
+.card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card.grid {
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+}
+
+.card.list {
+  flex-direction: row;
+  text-align: left;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* Circular Image */
+.card-img-circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  margin-bottom: 10px;
+}
+
+.card.list .card-img-circle {
+  margin-bottom: 0;
+  margin-right: 15px;
+  width: 60px;
+  height: 60px;
+}
+
+/* Card Content */
+.card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+}
+
+/* Card Title */
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+/* Card Body */
+.card-body {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+/* Remove Button */
+.remove-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+  color: #ff4d4f;
+  transition: transform 0.2s ease;
+}
+
+.remove-btn:hover {
+  transform: scale(1.2);
+}
+
+/* Grid Layout */
+.card-list.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* List Layout */
+.card-list.list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Post Card */
+.post-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post-card.grid {
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+}
+
+.post-card.list {
+  flex-direction: row;
+  text-align: left;
+}
+
+.post-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* Circular Image */
+.post-card-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  margin-bottom: 10px;
+}
+
+.post-card.list .post-card-img {
+  margin-bottom: 0;
+  margin-right: 15px;
+  width: 60px;
+  height: 60px;
+}
+
+/* Card Content */
+.post-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+}
+
+/* Title */
+.post-card-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+/* Body */
+.post-card-body {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+/* Remove Button */
+.remove-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+  color: #ff4d4f;
+  transition: transform 0.2s ease;
+}
+
+.remove-btn:hover {
+  transform: scale(1.2);
+}
+/* Feedback Form Container */
+.feedback-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Right Section */
+.right-section {
+  width: 100%;
+}
+
+/* Heading */
+.right-section h2 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.right-section .subtitle {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Row for side-by-side inputs */
+.row {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* Input Group */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.input-group.full {
+  width: 100%;
+}
+
+.input-group label {
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.input-group input,
+.input-group textarea {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.input-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Country Input with Icon */
+.country-input {
+  position: relative;
+}
+
+.country-input .search-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+/* Error Message */
+.error {
+  color: #ff4d4f;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+/* Phone Row */
+.phone-row .code {
+  flex: 1;
+}
+
+.phone-row .number {
+  flex: 2;
+}
+
+/* Submit Button */
+.submit-btn {
+  background-color: #775de1;
+  color: #fff;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #5c3cc7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+  }
+}
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5; /* light grey, change as you like */
+  font-family: Arial, sans-serif;
+}
